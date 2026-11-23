@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f72e9b4e-5575-48f7-a410-754c8e8b084f" name="Changes" comment="a e commerce application">
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/HELP.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/src/main/java/com/jt/Into_To_Rest/IntoToRestApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/src/main/java/com/jt/Into_To_Rest/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/src/main/java/com/jt/Into_To_Rest/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/src/test/java/com/jt/Into_To_Rest/IntoToRestApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/target/classes/com/jt/Into_To_Rest/IntoToRestApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/target/classes/com/jt/Into_To_Rest/Student.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/target/classes/com/jt/Into_To_Rest/StudentController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Into-To-Rest/target/test-classes/com/jt/Into_To_Rest/IntoToRestApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/java/com/example/one_to_one/ManyToOneApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/java/com/example/one_to_one/Subject.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/java/com/example/one_to_one/SubjectRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/java/com/example/one_to_one/Teacher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/java/com/example/one_to_one/TeacherRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Many-to-one/src/test/java/com/example/one_to_one/OneToOneApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/java/org/example/todoapp/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/java/org/example/todoapp/ToDoAppApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/java/org/example/todoapp/Todo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/java/org/example/todoapp/TodoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/java/org/example/todoapp/TodoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../To-do-app/src/test/java/org/example/todoapp/ToDoAppApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../backend/src/main/java/com/quickCommerce/backend/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/../backend/src/main/java/com/quickCommerce/backend/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/ConfigClass.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/Controller/CategoryController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/Controller/ProductController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/DemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/Exception/CategoryAlreadyExists.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/Exception/CategoryNotFound.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/Exception/GlobalException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/MyApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/MyComponent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/dto/CategoryDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/dto/ExceptionDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/dto/ProductDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/entity/Category.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/entity/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/mapper/CategoryMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/mapper/ProductMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/repository/CategoryRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/repository/ProductRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/service/CategoryService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/product/service/ProductService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/Demo/DemoApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/HELP.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/java/com/jt/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/java/com/jt/DependencyInjectionApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/java/com/jt/DieselEngine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/java/com/jt/Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/java/com/jt/PetrolEngine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/src/test/java/com/jt/dependency_injection/DependencyInjectionApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/classes/com/jt/Car.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/classes/com/jt/DependencyInjectionApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/classes/com/jt/DieselEngine.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/classes/com/jt/Engine.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/classes/com/jt/PetrolEngine.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../dependency-injection/target/test-classes/com/jt/dependency_injection/DependencyInjectionApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/HELP.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/Teacher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/jt/hello/AppConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/jt/hello/Greet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/jt/hello/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/jt/hello/Person.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/java/com/jt/hello/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/main/resources/beans.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/src/test/java/com/jt/hello/HelloApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/beans.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/Teacher.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/jt/hello/AppConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/jt/hello/Greet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/jt/hello/HelloApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/jt/hello/Person.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/classes/com/jt/hello/Student.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/surefire-reports/2026-08-13T21-13-21_006.dumpstream" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/surefire-reports/TEST-com.jt.hello.HelloApplicationTests.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/surefire-reports/com.jt.hello.HelloApplicationTests.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hello/target/test-classes/com/jt/hello/HelloApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/HELP.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/java/com/jt/intro_to_web/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/java/com/jt/intro_to_web/IntroToWebApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/java/com/jt/intro_to_web/Person.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/resources/templates/contact_page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/main/resources/templates/details-page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/src/test/java/com/jt/intro_to_web/IntroToWebApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/com/jt/intro_to_web/HelloController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/com/jt/intro_to_web/IntroToWebApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/com/jt/intro_to_web/Person.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/templates/contact_page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/classes/templates/details-page.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../intro-to-web/target/test-classes/com/jt/intro_to_web/IntroToWebApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/java/com.jpa_annotation_concept/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/java/com.jpa_annotation_concept/EmployeeRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/java/com.jpa_annotation_concept/EmployeeStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/java/com.jpa_annotation_concept/JpaAnnotationConceptApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/java/com/example/jpa_annotation_concept/JpaAnnotationConceptApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/test/java/com/example/jpa_annotation_concept/JpaAnnotationConceptApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concept/src/test/java/jpa_annotation_concept/JpaAnnotationConceptApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/main/java/com/example/jpa_annotation_concept/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/main/java/com/example/jpa_annotation_concept/EmployeeRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/main/java/com/example/jpa_annotation_concept/EmployeeStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/main/java/com/example/jpa_annotation_concept/JpaAnnotationConceptApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jpa-annotation-concepts/jpa-annotation-concept/src/test/java/com/example/jpa_annotation_concept/JpaAnnotationConceptApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/java/com/example/many_to_many/ManyToManyApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/java/com/example/many_to_many/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/java/com/example/many_to_many/StudentRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/java/com/example/many_to_many/Subject.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/java/com/example/many_to_many/SubjectRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../many-to-many/src/test/java/com/example/many_to_many/ManyToManyApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/MethodsOfJpaApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/OrderRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/Orders.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/OrdersService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/java/com/example/methods_of_jpa/ProductRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../methods-of-jpa/src/test/java/com/example/methods_of_jpa/MethodsOfJpaApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/java/com/example/one_to_one/Address.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/java/com/example/one_to_one/AddressRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/java/com/example/one_to_one/OneToOneApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/java/com/example/one_to_one/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/java/com/example/one_to_one/StudentRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-to-one/src/test/java/com/example/one_to_one/OneToOneApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/HELP.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/main/java/com/jt/Greet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/main/java/com/jt/Greeting.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/main/java/com/jt/SpringBeanLifecycleApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/main/resources/Banner.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/src/test/java/com/jt/SpringBeanLifecycleApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/classes/Banner.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/classes/com/jt/Greet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/classes/com/jt/Greeting.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/classes/com/jt/SpringBeanLifecycleApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../spring-bean-lifecycle/target/test-classes/com/jt/SpringBeanLifecycleApplicationTests.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Binay9337&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Binay9337/spring_proj.git&quot;,
+    &quot;accountId&quot;: &quot;9efb03c9-5ac5-4ed1-9ccc-7da1fe737f76&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3H33KtaJJ50qwhhao8Py53cS4vU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.demo [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DemoApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev-backend&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/SpringBoot_projects/demo&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="DemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="Spring_prj" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.product.DemoApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.DemoApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f72e9b4e-5575-48f7-a410-754c8e8b084f" name="Changes" comment="" />
+      <created>1785082864776</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785082864776</updated>
+    </task>
+    <task id="LOCAL-00001" summary="a quick commerce application">
+      <option name="closed" value="true" />
+      <created>1794567954607</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794567954607</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="a quick commerce application" />
+    <option name="LAST_COMMIT_MESSAGE" value="a quick commerce application" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="org.springframework.beans.factory.UnsatisfiedDependencyException" package="org.springframework.beans.factory" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/demo$DemoApplication.ic" NAME="DemoApplication Coverage Results" MODIFIED="1786863755586" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.product.*</FILTER>
+    </SUITE>
+  </component>
+</project>
